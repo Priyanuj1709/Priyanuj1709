@@ -1,26 +1,34 @@
-![logo](Banner.png)
-<h1 align="center">Hi 👋, I'm Priyanuj Choudhury</h1>
-<h3 align="center">A passionate Engineering student from Mumbai, India.</h3>
+# Hi, I'm Priyanuj 👋
 
-- 📫 How to reach me **pchoudhury1709@gmail.com**
+**MSc Artificial Intelligence graduate (University of York)** building practical AI tools: LLM applications, local models and ML pipelines that solve real business problems.
 
-- ⚡ Fun fact **I love Music.**
+📍 York, UK · Open to AI / LLM engineering and AI consulting roles in the UK and Mumbai
 
-<img align="right" alt="Coding" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+---
 
+### 🔭 What I'm working on
+- A set of hands-on AI projects: local LLMs, tool calling, model benchmarking
+- Coming soon: a RAG knowledge assistant (retrieval-augmented generation over documents)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@priyanujc17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@priyanujc17" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/Priyanuj Choudhury" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Priyanuj Choudhury" height="30" width="40" /></a>
-<a href="https://codesandbox.com/priyanuj1709" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="priyanuj1709" height="30" width="40" /></a>
-<a href="https://fb.com/priyanuj choudhury" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Priyanuj Choudhury" height="30" width="40" /></a>
-<a href="https://instagram.com/priyanuj_1709" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="priyanuj_1709" height="30" width="40" /></a>
+### 📌 Featured projects
+| Project | What it does | Stack |
+|---|---|---|
+| [manufacturing-bottleneck-simulator](https://github.com/Priyanuj1709/manufacturing-bottleneck-simulator) | My MSc dissertation: a factory simulation that finds production bottlenecks and uses a genetic algorithm to optimise the layout | Python |
+| [enterprise-ai-model-benchmark](https://github.com/Priyanuj1709/enterprise-ai-model-benchmark) | Compares a small local LLM against a supervised classifier for sorting e-commerce customer enquiries | Python, Ollama, scikit-learn |
+| [ai-order-tracking-assistant](https://github.com/Priyanuj1709/ai-order-tracking-assistant) | A chat assistant that answers order questions by calling tools against an order database | Python, Ollama, Llama 3.2, Pydantic |
+
+### 🧰 Toolkit
+**AI & LLMs:** OpenAI API · Llama · Mistral · Gemma · Ollama · Hugging Face · prompt engineering · structured outputs · tool calling · RAG · ChromaDB / FAISS · AI agents · MCP · n8n
+**Machine learning & data:** scikit-learn · XGBoost · forecasting · SHAP · Pandas · NumPy · SQL
+**Build & ship:** FastAPI · Streamlit · Docker · Git · React
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,sklearn,fastapi,docker,git,github,mysql,react,js,linux" alt="Tools I use" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+### 📫 Get in touch
+- Email: pchoudhury1709@gmail.com
+- LinkedIn: [linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+- Portfolio: *coming soon*
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=priyanuj1709&show_icons=true&locale=en&layout=compact" alt="priyanuj1709" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=priyanuj1709&show_icons=true&locale=en" alt="priyanuj1709" /></p>
+<sub>🎸 Outside of code, I play music.</sub>
