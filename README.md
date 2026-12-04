@@ -19,7 +19,9 @@
 
 ### 🧰 Toolkit
 **AI & LLMs:** OpenAI API · Llama · Mistral · Gemma · Ollama · Hugging Face · prompt engineering · structured outputs · tool calling · RAG · ChromaDB / FAISS · AI agents · MCP · n8n
+
 **Machine learning & data:** scikit-learn · XGBoost · forecasting · SHAP · Pandas · NumPy · SQL
+
 **Build & ship:** FastAPI · Streamlit · Docker · Git · React
 
 <p>
