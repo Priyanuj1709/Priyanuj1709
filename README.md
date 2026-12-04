@@ -31,6 +31,6 @@
 ### 📫 Get in touch
 - Email: pchoudhury1709@gmail.com
 - LinkedIn: [linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-- Portfolio: *coming soon*
+- Portfolio: (https://priyanuj1709.github.io/)
 
 <sub>🎸 Outside of code, I play music.</sub>
