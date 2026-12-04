@@ -30,7 +30,6 @@
 
 ### 📫 Get in touch
 - Email: pchoudhury1709@gmail.com
-- LinkedIn: (https://www.linkedin.com/in/priyanuj-choudhury-13735924b/)
-- Portfolio: (https://priyanuj1709.github.io/)
-
+- LinkedIn: [linkedin.com/in/priyanuj-choudhury](https://www.linkedin.com/in/priyanuj-choudhury-13735924b/)
+- Portfolio: [priyanuj1709.github.io](https://priyanuj1709.github.io/)
 <sub>🎸 Outside of code, I play music.</sub>
